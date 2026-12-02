@@ -1,0 +1,46 @@
+"item","target_pair","high_scorers_choosing_key","most_popular_wrong_pair","high_scorers_choosing_it","flag"
+"Q1","large / big",0.997289972899729,"tiny / big",0.00120445648900933,FALSE
+"Q2","shovel / spade",0.996687744655224,"spade / club",0.001806684733514,FALSE
+"Q3","rob / steal",0.997591087021981,"walk / steal",0.00120445648900933,FALSE
+"Q4","finish / cap",0.693766937669377,"squeak / talk",0.105691056910569,TRUE
+"Q5","recall / remember",0.99488105992171,"efface / divest",0.00240891297801867,FALSE
+"Q6","implore / beg",0.994579945799458,"recant / answer",0.00301114122252334,FALSE
+"Q7","deal / sale",0.571213489912677,"claim / recoup",0.187895212285456,TRUE
+"Q8","negligent / lax",0.988858777476664,"mindful / neurotic",0.004516711833785,FALSE
+"Q9","quash / defeat",0.98193315266486,"quash / evade",0.00933453778982234,FALSE
+"Q10","partner / companion",0.984040951520626,"entrapment / fool",0.0132490213791027,FALSE
+"Q11","junk / trash",0.996988858777477,"junk / punch",0.000903342366757001,FALSE
+"Q12","trivial / minor",0.99488105992171,"trivial / crude",0.004516711833785,FALSE
+"Q13","prattle / chatter",0.996988858777477,"prattle / siren",0.000602228244504667,FALSE
+"Q14","above / over",0.996386630532972,"above / pierce",0.000903342366757001,FALSE
+"Q15","designate / specify",0.97801866907558,"capitulate / specify",0.00602228244504667,FALSE
+"Q16","drop / fall",0.984944293887383,"drop / spit",0.00240891297801867,FALSE
+"Q17","fly / soar",0.997892201144234,"fly",0.000602228244504667,FALSE
+"Q18","muster / convene",0.875940981632039,"perplex / feign",0.046070460704607,FALSE
+"Q19","crimp / pleat",0.924721469436917,"cistern / bastion",0.017163504968383,FALSE
+"Q20","beguile / seduce",0.99096657633243,"beguile / reveal",0.00210779885576634,FALSE
+"Q21","dowager / matron",0.931044866004216,"matron / sire",0.0141523637458597,FALSE
+"Q22","solo / alone",0.996386630532972,"inverted / alone",0.00210779885576634,FALSE
+"Q23","standard / normal",0.990063233965673,"protracted / florid",0.00602228244504667,FALSE
+"Q24","lackluster / drab",0.99608551641072,"admissible / lackluster",0.001806684733514,FALSE
+"Q25","related / pertinent",0.829870520927432,"intrinsic / pertinent",0.103884372177055,TRUE
+"Q26","annoying / obnoxious",0.925624811803674,"clicker / counter",0.046973803071364,FALSE
+"Q27","incipient / nascent",0.710328214393255,"incipient / galling",0.0773863294188498,FALSE
+"Q28","noted / illustrious",0.972598614875038,"noted / subsidiary",0.00542005420054201,FALSE
+"Q29","breach / rupture",0.985245408009636,"harmony / acquiesce",0.0102378801565793,FALSE
+"Q30","influence / power",0.979223125564589,"influence / cauterize",0.00542005420054201,FALSE
+"Q31","rage / anger",0.998193315266486,"rage",0.000602228244504667,FALSE
+"Q32","mean / harsh",0.97801866907558,"sector / mean",0.00481782595603734,FALSE
+"Q33","house / domicile",0.998795543510991,"carnival / domicile",0.000301114122252334,FALSE
+"Q34","depression / despondency",0.991267690454682,"despondency / hysteria",0.004516711833785,FALSE
+"Q35","memorandum / note",0.955133995784402,"catalogue / note",0.0319180969587474,FALSE
+"Q36","epistle / letter",0.925323697681421,"ligature / letter",0.00782896717856067,FALSE
+"Q37","titanic / gargantuan",0.998193315266486,"promiscuous / gargantuan",0.000602228244504667,FALSE
+"Q38","stanchion / pole",0.775669978922011,"stanchion / forstall",0.0779885576633544,FALSE
+"Q39","yearn / hanker",0.978319783197832,"despair / indolence",0.00813008130081301,FALSE
+"Q40","bifurcate / fork",0.879253236976814,"shatter / bifurcate",0.0439626618488407,FALSE
+"Q41","omen / harbinger",0.982535380909365,"omen / mystic",0.00752785305630834,FALSE
+"Q42","hightail / abscond",0.931044866004216,"report / surmise",0.044263775971093,FALSE
+"Q43","fractious / querulous",0.662149954832882,"fugacious / vapid",0.0331225534477567,FALSE
+"Q44","pilot / trial",0.740439626618488,"cardinal / pilot",0.0864197530864197,FALSE
+"Q45","fixed / permanent",0.922914784703403,"fixed / stagnant",0.0653417645287564,FALSE

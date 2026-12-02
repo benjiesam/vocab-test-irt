@@ -1,0 +1,4 @@
+"item_set","n_items","mean_delta_romance","mean_delta_germanic","items_where_romance_gt_germanic","n_romance","n_germanic","mean_difference"
+"C items favouring non-native speakers",7,4.18690569964726,2.29198046973185,7,407,399,1.89492522991541
+"C items favouring native speakers",7,-5.32882457730785,-3.43481258448528,1,407,399,-1.89401199282257
+"All other items",31,-0.0429776601516953,0.124116291082112,11,407,399,-0.167093951233808

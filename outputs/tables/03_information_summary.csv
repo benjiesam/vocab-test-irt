@@ -1,0 +1,8 @@
+"quantity","value"
+"Peak test information",27.0072212065217
+"Theta at peak",-0.93
+"Lowest theta with conditional reliability >= .80",-3.56
+"Highest theta with conditional reliability >= .80",1.34
+"Share of test takers below that range",0.00566828226402694
+"Share of test takers above that range",0.068594430296558
+"Items with b below 0 (easier than the average test taker)",37
